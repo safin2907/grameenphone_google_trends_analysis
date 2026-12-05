@@ -1,0 +1,280 @@
+GRAMEENPHONE: SEARCH DEMAND AND COMPETITIVE POSITION
+Analytical report for business decision-makers
+Daily data window: 6 September 2026 to 4 December 2026
+Prepared: 5 December 2026
+
+Source notebook: notebooks/Grameenphone_Data_Analysis.ipynb
+Labels used: [FACT] observed in the data, [INTERPRETATION] our reading of it,
+[CONTEXT] public information from outside the supplied files.
+
+
+1. EXECUTIVE SUMMARY
+
+This analysis measures public SEARCH INTEREST. The supplied files contain no
+subscriber, revenue, market share, network or satisfaction data, and nothing
+here should be read as a statement about those.
+
+- [FACT] Grameenphone (GP) search interest is flat. Monthly daily averages were
+  71.7 (September, from the 6th), 71.9 (October) and 71.4 (November) on a
+  0-100 index.
+- [FACT] GP is ahead of Banglalink on 84 of 88 comparable days, with 1.33 times
+  its average index and 57.1% of the two brands' combined search interest.
+- [FACT] The relative lead narrowed: GP's share of the two brands was 59.0% in
+  September, 57.0% in October and 55.6% in November. Banglalink's average rose
+  13.2% from September to November; GP's changed by -0.3%.
+- [FACT] GP leads in six of seven reported divisions and trails in Khulna
+  (48% against 52%). Mymensingh is not in the data.
+- [FACT] Among GP service searches, offers and packs (23.1%), the app and
+  self-service (20.8%) and SIM matters (20.0%) carry the most weight.
+
+[INTERPRETATION] GP's visibility is large and steady but not growing, while the
+secondary competitor has gained ground in relative terms. The evidence for the
+narrowing is moderate to weak and should be monitored, not treated as settled.
+
+Priority actions: diagnose Khulna, track the two-brand search share weekly, and
+make routine account tasks easier to complete.
+
+
+2. PROJECT BACKGROUND AND OBJECTIVES
+
+The objective is to understand GP's position using the four supplied files, with
+Banglalink as a secondary comparison. Questions addressed:
+  a. Is interest in GP rising, stable or falling?
+  b. How large and stable is the lead over Banglalink?
+  c. Which days were unusual?
+  d. Where is GP relatively strong or weak?
+  e. What are people trying to do when they search around GP?
+
+
+3. DATA SOURCES AND METHODOLOGY
+
+  File            Content                                     Records
+  gp_bl.csv       Daily interest index, GP and Banglalink     90 days
+  by_region.csv   GP / Banglalink split by division           7 divisions
+  top_q.csv       Leading related queries and change %        50 queries
+  rising_q.csv    Fastest growing related queries             50 queries
+
+The structure of the files matches Google Trends exports. This is an inference:
+the files do not name their source. Google describes the index as a scaled
+sample of searches, not a count; low-volume terms show as 0 and statistical
+noise is added.
+
+Methods: quality checks; daily and monthly averages; trend estimates that allow
+for day-to-day dependence (Newey-West), with a Theil-Sen cross-check; block
+bootstrap for the October to November change; robust anomaly detection;
+correlation; and keyword-rule grouping of queries by intent.
+
+The query files have no dates or regions and were analysed on their own.
+
+
+4. DATA QUALITY AND LIMITATIONS
+
+Quality findings:
+- No empty cells, duplicate rows or missing calendar days.
+- Banglalink shows 0 on 20 and 21 September while every other day is 40 or
+  higher. Both values were treated as missing and not filled in.
+- GP's sharp fall on 19-21 September sits next to those zeros. A data collection
+  disturbance cannot be ruled out.
+- The regional file omits Mymensingh, one of Bangladesh's eight divisions.
+- Ten queries appear in both query files, with identical values.
+
+Limitations:
+- Search interest is not market share, subscribers, sales or satisfaction.
+- Geography, category, search-term settings and the periods of the regional and
+  query files are not recorded.
+- Ninety days cannot show yearly growth or seasonality. September and December
+  are partial months.
+- Regional figures compare two brands inside a division. They do not show which
+  division searches most.
+- Query values are rounded and relative; many rising queries have very small
+  bases.
+- Grouping queries by intent involves judgement. The Bengali term "Grameen" may
+  refer to organisations other than Grameenphone.
+
+
+5. GRAMEENPHONE: BUSINESS PERFORMANCE ANALYSIS
+
+5.1 Level and stability
+[FACT] Across 90 days GP averaged 71.7 (median 71, range 39 to 100). Day-to-day
+variation was 12.6% of the average. The estimated trend is -0.59 points per 30
+days and is not distinguishable from zero (p = 0.66).
+[INTERPRETATION] Brand search demand is steady. The business has neither a
+demonstrated gain nor a demonstrated loss in absolute search interest.
+
+5.2 Unusual days
+[FACT] Spikes: 12 September (93), 23 September (100), 8 October (91).
+Drops: 19 September (39), 21 September (53).
+[INTERPRETATION] These may reflect campaigns, service events, news or data
+noise. The files cannot say which. Compare them with internal event records.
+
+5.3 Day of week
+[FACT] Friday averaged 65.8 against 75.0 on Wednesday. The statistical evidence
+is marginal (p = 0.048).
+[INTERPRETATION] Worth monitoring; not firm enough to drive scheduling alone.
+
+5.4 Regional position (GP share against Banglalink)
+  Sylhet 70%, Rajshahi 66%, Rangpur 65%, Barisal 64%
+  Chittagong 56%, Dhaka 55%, Khulna 48%
+[INTERPRETATION] The lead is thinnest in Chittagong and Dhaka and reversed in
+Khulna.
+
+5.5 What customers search for
+[FACT] Share of index points among GP service queries in the top list:
+  Offers, internet and minute packs     23.1%
+  App and self-service                  20.8%
+  SIM purchase and recycling            20.0%
+  Customer service and support          14.6%
+  Balance and number checks             13.1%
+  Emergency balance and loan             5.4%
+  Devices and home connectivity          2.3%
+  Other GP products                      0.8%
+Brand-name-only and competitor queries are excluded. Most of the SIM weight
+comes from one broad query, "gp sim".
+[INTERPRETATION] Offers, balance or number checks and emergency credit together
+make up 41.6%. These are routine tasks that should be quick to complete.
+
+5.6 Language
+[FACT] Bengali-script queries are 5 of the 50 top queries and hold 13.0% of
+listed index points. Most are brand names.
+
+
+6. KEY TRENDS AND FINDINGS
+
+- Established queries: 28 of 50 top queries rose, 21 fell and 1 was flat.
+- App searches are mixed: "my gp apps" and "gp apps" rose 30%, while the larger
+  term "my gp" fell 9%.
+- Falling: "gp wifi" -30%, "gp customer care number" -20%, "gp recharge" -9%.
+- Rising list: 25 of 50 queries concern balance or number checks, packs, or
+  emergency credit.
+- Breakout (growth of 5,000% or more): "gp futuremakers", "gp online shop" and
+  "how to check grameenphone internet balance".
+- A Bengali search for a GP service touch point rose 3,400%.
+- Other risers: "my gp apk" 170%, "gp shield" 160%, "grameenphone live chat"
+  140%, "gp emergency balance check code" 130%.
+All the Breakout and touch point terms have an index of 0, meaning very low
+volume. They are early signals, not evidence of large demand.
+
+[CONTEXT] GP Shield is a paid online security service announced by GP in
+November 2025.
+
+
+7. COMPETITIVE ANALYSIS: GRAMEENPHONE VS. BANGLALINK
+
+                                  Grameenphone    Banglalink
+  Average index (88 shared days)          72.0          54.3
+  Days ahead                                84             4
+  Day-to-day variation                   12.2%         16.1%
+  September average (from 6th)            71.7          50.4
+  October average                         71.9          54.6
+  November average                        71.4          57.0
+
+(GP's average is 72.0 on the 88 shared days and 71.7 on all 90 days.)
+
+Where GP is stronger: level, consistency and six of seven divisions.
+Where GP is weaker: momentum, and its position in Khulna.
+
+How solid is the narrowing?
+- [FACT] GP's two-brand share fell by about 1.34 points per 30 days
+  (95% range 0.03 to 2.65; p = 0.045). This only just passes the usual test.
+- [FACT] Leaving out the 28 September to 12 October period, which holds
+  Banglalink's spikes, the fall is 1.62 points per 30 days (p = 0.006). That
+  period was chosen after seeing the data, so treat this as a robustness check.
+- [FACT] October to November alone is not conclusive: the share changed by
+  -1.33 points, with a 95% range of -2.99 to +1.01.
+- [FACT] Banglalink's own upward trend over all days is not significant
+  (+2.18 points per 30 days, p = 0.14).
+- [FACT] The 7-day share reached a low of 52.7% and ended the window at 57.2%.
+
+Banglalink spiked on 28-29 September and 8-9 October. Daily interest in the two
+brands is only weakly related (correlation 0.31).
+
+Other competitors. [FACT] "robi" (-3%), "banglalink" (+8%) and "airtel" (-20%)
+appear in the top queries; "cirkle" (+200%) and "banglalink number check" (+80%)
+in the rising queries. [CONTEXT] Cirkle is the new name, announced in August
+2026, of Robi's Airtel youth brand. [INTERPRETATION] The Airtel fall and Cirkle
+rise are consistent with that renaming. These queries do not show that GP
+customers are switching.
+
+
+8. CRITICAL INSIGHTS AND IDENTIFIED CHALLENGES
+
+1. Scale without growth. GP's interest is high but flat.
+2. Narrowing relative lead. Monthly share fell in both October and November,
+   although the latest 7-day figure had recovered from its low.
+3. Khulna. The only reported division where Banglalink is ahead. The cause is
+   unknown from this data.
+4. Routine tasks drive searching. This may indicate that customers do not find
+   balances, numbers and packs easily; it may also be normal behaviour.
+5. Support demand. Customer care, live chat and touch point searches could
+   signal service friction. Complaint data is needed to confirm.
+6. Measurement gap. Search data alone cannot show commercial performance.
+
+
+9. BUSINESS OPPORTUNITIES
+
+- Self-service: guide task searches straight to the MyGP app or a short answer.
+- Bengali help content for common tasks. The current data shows Bengali use
+  mainly for brand names, so test demand before large investment.
+- Digital products: follow early interest in GP Shield, GP Cloud and the online
+  shop.
+- Youth and employer brand: FutureMakers, careers and jobs searches are rising.
+- Regional strength: Sylhet, Rajshahi, Rangpur and Barisal offer a base to learn
+  what works and test it in Khulna.
+
+
+10. STRATEGIC RECOMMENDATIONS
+
+Owners, targets and time frames are proposals to be agreed internally.
+
+1. Diagnose Khulna (next 30-60 days; regional and network teams).
+   Review gross additions, churn, complaints, network measures and local
+   competitor offers by district. Decide on action only after that review.
+   Success measure: a documented cause and, if confirmed, a recovery target.
+
+2. Track search share weekly (start within 2 weeks; marketing insights).
+   Use identical export settings each time. Suggested review trigger: the 7-day
+   share stays below 53% for 7 days, roughly the low seen in this window.
+   Add Robi and Cirkle to the tracked terms.
+
+3. Simplify routine tasks (next quarter; digital product team).
+   Publish clear Bengali and English pages for balance, number, pack and
+   emergency credit tasks, linked to the app. Measure task completion and
+   related care-call volume.
+
+4. Review the support journey (next 60 days; customer experience).
+   Check that live chat, care numbers and touch point locations are accurate and
+   easy to find. Compare against contact-reason data.
+
+5. Check the SIM journey (next quarter; sales and digital).
+   Test the path for buying, pricing and checking recycled SIMs.
+
+6. Keep an event calendar (ongoing; marketing and operations).
+   Record campaigns, tariff changes and outages. Start with 12 September,
+   23 September and 8 October.
+
+7. Close the data gap (next quarter; analytics).
+   Join search data with at least 24 months of subscribers, revenue, churn and
+   network measures by division. Document source and settings for every export,
+   and include Mymensingh.
+
+
+11. CONCLUSION
+
+GP holds a clear and consistent lead over Banglalink in search interest, but the
+lead is not widening and, on balance of evidence, narrowed over the 90 days.
+Khulna needs investigation, and routine account tasks are an obvious place to
+improve the customer experience. Before committing significant spend, GP should
+confirm these signals with internal commercial and network data.
+
+
+SOURCES FOR CONTEXT AND DEFINITIONS
+- Google Trends data FAQ:
+  https://support.google.com/trends/answer/4365533?topic=13975
+- Google Trends related searches:
+  https://support.google.com/trends/answer/4355000
+- Dhaka Tribune, Airtel is now Cirkle:
+  https://www.dhakatribune.com/business/417693/airtel-is-now-cirkle
+- Developing Telecoms, Robi renames Airtel youth brand:
+  https://developingtelecoms.com/telecom-technology/60-consumer-ecosystems/20699-robi-axiata-drops-airtel-youth-brand-renames-it-cirkle.html
+- The Financial Express, GP Shield:
+  https://today.thefinancialexpress.com.bd/print/gp-shield-introduced-for-safer-digital-experiences-1763052693

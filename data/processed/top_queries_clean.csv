@@ -1,0 +1,51 @@
+﻿query,interest,change_raw,query_english,is_breakout,change_pct,language,segment
+gp,100,2%,gp,False,2,Latin script,Brand name only
+grameenphone,44,6%,grameenphone,False,6,Latin script,Brand name only
+গ্রামীন,20,20%,Grameen (Bengali),False,20,Bengali,Brand name only
+gp sim,16,20%,gp sim,False,20,Latin script,SIM purchase and recycling
+my gp,15,-9%,my gp,False,-9,Latin script,App and self-service
+গ্রামীণফোন,10,20%,Grameenphone (Bengali),False,20,Bengali,Brand name only
+gp offer,9,-5%,gp offer,False,-5,Latin script,"Offers, internet and minute packs"
+grameenphone customer care,7,10%,grameenphone customer care,False,10,Latin script,Customer service and support
+gp internet,7,0%,gp internet,False,0,Latin script,"Offers, internet and minute packs"
+জিপি,6,3%,GP (Bengali),False,3,Bengali,Brand name only
+gp customer care,5,-7%,gp customer care,False,-7,Latin script,Customer service and support
+gp mb,5,1%,gp mb,False,1,Latin script,"Offers, internet and minute packs"
+grameen phone,4,-6%,grameen phone,False,-6,Latin script,Brand name only
+robi,4,-3%,robi,False,-3,Latin script,Competitor brands
+গ্রামীন সিম,4,20%,Grameen SIM (Bengali),False,20,Bengali,SIM purchase and recycling
+gp number check,4,-1%,gp number check,False,-1,Latin script,Balance and number checks
+grameenphone sim,4,5%,grameenphone sim,False,5,Latin script,SIM purchase and recycling
+gp apps,3,30%,gp apps,False,30,Latin script,App and self-service
+gp app,3,10%,gp app,False,10,Latin script,App and self-service
+banglalink,3,8%,banglalink,False,8,Latin script,Competitor brands
+gp balance check,3,5%,gp balance check,False,5,Latin script,Balance and number checks
+my gp apps,3,30%,my gp apps,False,30,Latin script,App and self-service
+gp minute check,2,1%,gp minute check,False,1,Latin script,Balance and number checks
+gp recharge,2,-9%,gp recharge,False,-9,Latin script,"Offers, internet and minute packs"
+gp loan,2,-6%,gp loan,False,-6,Latin script,Emergency balance and loan
+gp internet offer,2,-2%,gp internet offer,False,-2,Latin script,"Offers, internet and minute packs"
+grameenphone customer care number,2,-2%,grameenphone customer care number,False,-2,Latin script,Customer service and support
+airtel,2,-20%,airtel,False,-20,Latin script,Competitor brands
+emergency balance gp,2,20%,emergency balance gp,False,20,Latin script,Emergency balance and loan
+gp emergency balance,2,10%,gp emergency balance,False,10,Latin script,Emergency balance and loan
+gp minute offer,2,-1%,gp minute offer,False,-1,Latin script,"Offers, internet and minute packs"
+gp customer care number,2,-20%,gp customer care number,False,-20,Latin script,Customer service and support
+my gp app,2,20%,my gp app,False,20,Latin script,App and self-service
+grameenphone number check,2,20%,grameenphone number check,False,20,Latin script,Balance and number checks
+গ্রামীণফোন কাস্টমার কেয়ার,2,20%,Grameenphone customer care (Bengali),False,20,Bengali,Customer service and support
+gp wifi,2,-30%,gp wifi,False,-30,Latin script,Devices and home connectivity
+gp internet check,2,4%,gp internet check,False,4,Latin script,Balance and number checks
+gp mb check,2,-6%,gp mb check,False,-6,Latin script,Balance and number checks
+gp router,1,-20%,gp router,False,-20,Latin script,Devices and home connectivity
+grameenphone balance check,1,-2%,grameenphone balance check,False,-2,Latin script,Balance and number checks
+my gp login,1,-6%,my gp login,False,-6,Latin script,App and self-service
+gp roaming,1,-10%,gp roaming,False,-10,Latin script,"Offers, internet and minute packs"
+gp sim buy,1,-5%,gp sim buy,False,-5,Latin script,SIM purchase and recycling
+gp sim price,1,10%,gp sim price,False,10,Latin script,SIM purchase and recycling
+grameenphone customer care near me,1,20%,grameenphone customer care near me,False,20,Latin script,Customer service and support
+gp offer check,1,20%,gp offer check,False,20,Latin script,Balance and number checks
+gp flexiplan,1,10%,gp flexiplan,False,10,Latin script,"Offers, internet and minute packs"
+flexiplan gp,1,10%,flexiplan gp,False,10,Latin script,"Offers, internet and minute packs"
+gp emergency balance code,1,10%,gp emergency balance code,False,10,Latin script,Emergency balance and loan
+skitto,1,-2%,skitto,False,-2,Latin script,Other GP products

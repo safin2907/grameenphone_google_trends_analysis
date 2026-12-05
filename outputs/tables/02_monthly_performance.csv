@@ -1,0 +1,5 @@
+﻿month,days,bl_valid_days,gp_mean,bl_mean,gp_share_of_two,gp_change_pct,bl_change_pct,share_change_points,complete_month
+2026-09,25,23,71.68,50.39,58.99,,,,False
+2026-10,31,31,71.87,54.65,56.98,0.27,8.44,-2.01,True
+2026-11,30,30,71.43,57.03,55.65,-0.61,4.37,-1.33,True
+2026-12,4,4,72.0,53.75,57.21,0.79,-5.76,1.56,False

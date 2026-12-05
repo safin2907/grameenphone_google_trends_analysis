@@ -1,0 +1,14 @@
+﻿metric,value
+gp_mean,71.68
+gp_median,71.0
+bl_mean_valid_days,54.31
+gp_ahead_days,84.0
+valid_days,88.0
+gp_to_bl_ratio,1.33
+gp_share_of_two_pct,57.06
+gp_share_sep_pct,58.99
+gp_share_oct_pct,56.98
+gp_share_nov_pct,55.65
+share_trend_points_per_30d,-1.342
+share_trend_p,0.045
+bengali_pct_of_query_points,13.0
